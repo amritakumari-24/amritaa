@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width,initial scale=1.0">
+        <title>My first web page</title>
+        <link rel="icon" href="html5.png" type="image/x-icon">
+        <link rel="stylesheet" href="main.css" type="text/css">
+    </head>
+    <body>
+        <h1>let's learn about html</h1>
+        <hr>
+
+        <nav aria-label="primary-navigation">
+            
+            <ul>
+                <li>
+                    <a href="#html">learn HTML</a>
+                    
+                </li>
+                <li>
+                    <a href="#address">myaddress</a>
+
+                </li>
+            </ul>
+        </nav>
+
+        <article id="html"> <!--sections both are same wecan sec under the article-->
+        <p>At first let me tell me tell you guyz that from where i am learning this <em>course</em></p>
+        <p>let me give you the channel name link to the video 
+            so i am learning this from "free code camp"
+            <link ref=""
+        </p>
+           <br>&nbsp;&nbsp;&nbsp;these tags are given to give spaces..and the number of spaces are equal to the number of these tags</br>
+           <p>let me tell what extensions i have downloade to learn html</p>
+           <br>&nbsp;&nbsp;&nbsp;prettier-it formats our code and so it becomes easy for us in typing</br>
+
+
+        <h2>so a -<abbr  title="indian international technology"><a href=https.google.com >IIT</a></abbr> </h2>
+
+        <p>new tag to write the abbreviation is abbr and "strong" works for cursiving<strong>lalala</strong></p>
+    </article>
+        
+        <hr>
+
+        <section id="fullform">
+
+        
+        <ol>
+            <li>
+        <h3>now its turn for the fullform</h3>
+        <p>ol,ul,li,dl,dt,dd, stand for </p>
+        <li>ordered list</li>
+        <li>unordered list</li>
+        <li>list</li>
+        <li>description list and the br works for </li>
+        </li>
+        </ol>
+        <aside>
+            <table>
+                <caption>my daily schedule</caption>
+                <thead>
+                <tr>
+                    <th>&nbsp;</th>
+                    <th>time</th>
+                    <th>activity</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <th>morning</th> <!---another way id="morning
+                    "scope="row">Morning</th<td headers="time morning">-->
+                    <td>
+                        <time datetime="12:00">12pm</time>-<time datetime="17:00>5pm"</time>
+                    </td>
+                    <td>eat lunch</td>
+                </tr>
+                <tr>
+                    <th>break</th>
+                    <td>
+                        <time datetime="17:00">5pm</time>-<time datetime="19:00">7pm</time>
+                    </td>
+                    <td>studyyyy</td>
+                </tr>
+                <tr>
+                    <th>evening</th>
+                    <td rowspan="2">all the time</td>
+                    <td>free time</td>
+                </tr>
+                <tr>
+                    <th>night</th>
+                    <td>sleep</td>
+                </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">so that my timetable are u all happy</td>
+                        
+                    </tr>
+                </tfoot>
+            </table>
+        
+            <details>
+                <summary>guess the <mark>number of hrs to code</mark></summary>
+                <p>3hrs per day i start at<time datetime="8:00">8 am</time>and write code for6 hrs</p>
+<!--for duration datetime="PT3H"-->
+            </details>
+        </aside>
+        <ol>
+        
+            <li>
+        <p>so my name is amrita kumari</p>
+
+        </section>
+
+        <h3>my address is</h3>
+            <address>delhi mtero station to howrah to london to muzzaffarpur<br>
+            so lets go there<br>
+            </address>
+            </li>
+
+        
+        </ol>
+        <dl>
+            <dt>so i am persuing btech in electronic and communjcation engineering
+                so i am persuing btech in electronic and communjcation engineering</dt>
+                <dd>so hurrayyy lets what can we achieve in life</dd>
+
+        </dl>
+        <hr>
+        <article id="contact">
+            <h2>Contact me</h2>
+            <form action="https:httpbin.org/get"
+            method="get">
+            <fieldset>
+                <legend>Personal info</legend>   
+            <p>
+                <label for="Lastname">Lastname: </label>
+                <input type="text"name="Lastname"
+                id="Lastname" placeholder="shaw" autocomplete="on" required autofocus>
+                
+            </p>
+            <p>
+                <label for="Lastname">Lastname: </label>
+                <input type="text"name="Lastname"
+                id="Lastname" placeholder="shaw" autocomplete="on" required autofocus>
+            </p>
+            <p>
+                <label for="Password">Password: </label>
+                <input type="text"name="Password"
+                id="Password" placeholder="ur secret" required>
+            </p>
+            <p>
+                <label for="phone">Phone: </label>
+                <input type="tel" name="Phone"
+                id="Phone" placeholder="9867543210" pattern="[91+]{0-9}"  required >
+            </p>
+            <p>
+                <label for="decade">favourite decade: </label>
+                <input type="number" name="decade"
+                id="decade" min="1950" max="2026" 
+                step="10" value="1980">
+            </p>
+            <!--
+            <p>
+                <label for="coffee">favourite coffee:</label>
+                <input type="text name=coffee" id="coffee" list="coffe-list">
+                <datalist id="coffe-list">
+                    <option value="coffee"></option>
+                    <option value="latte"></option>
+                    <option value="espresso"></option>
+                    <option value="cortado"></option>
+                </datalist>
+            </p>
+            -->
+            <p>
+                <label for="coffee">Favourite coffees</label>
+                <select name="coffee" id="coffee" multiple size="S">
+                    <optgroup label="coffees">
+                        <option value="regular coffee">Regular coffee</option>
+                        <option value="iced coffe">Iced coffee</option>
+                    </optgroup>
+                    <optgroup label="espresso">
+                        <option value="latte"selected>Latte</option>
+                        <option value="cortado">Cortado</option>
+                    </optgroup>
+                </select>
+            </p>
+            </fieldset>
+
+            <br>
+            <fieldset>
+                <legend>what is your fav food</legend>
+                <p>
+                    <input type="radio" name="food" id="tacos">
+                    <label for="tacos">Tacos</label>
+                </p>
+                <p>
+                    <input type="radio" name="pizza" id="tacos">
+                    <label for="pizza">Tacos</label>
+                </p>
+                <p>
+                    <input type="radio" name="burger" id="tacos">
+                    <label for="burger">Tacos</label>
+                </p>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>do u have pets</legend>
+                <p>
+                <input type="checkbox" name="pets"
+                id="dog">
+                <label for="dog">Dog</label>
+                </p>
+                <p>
+                <input type="checkbox" name="pets"
+                id="cat">
+                <label for="cat">cat</label>
+                </p>
+                <p>
+                <input type="checkbox" name="pets"
+                id="cow">
+                <label for="cow">cow</label>
+                </p>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>send me a note</legend>
+                <label for="message">your message</label>
+                <br>
+                <textarea name="message" id="message" cols="30" rows="10 placeholder=Type here message here"></textarea>
+            </fieldset>
+            <br>
+            <button type="submit">Submit</button>
+            <button typr="submit" formaction="https://httpbin.org/post" formmethod="post">Post</button>
+            <button type="reset">Reset</button>  
+         </form>
+         </form>
+
+        </article>
+        <p>
+           &lt;&lt;&lt;&lt; &copy;to learn more about<a href="about.html"> click here</a>&gt;&gt;&gt;&gt;
+        </p>
+        <p>
+            <a href="#">back to top</a>
+        </p>
+        
+
+    </body>
+</html>  

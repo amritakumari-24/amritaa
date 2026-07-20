@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>dom projects</title>
+    <body>
+        <p>Youtube Subscribe Button</p>
+        <button onclick="
+        subscribe();
+         
+        "class="js-subscribe-button">Subscribe</button>
+        <script>
+           function subscribe(){
+             const buttonElement = document.querySelector('.js-subscribe-button');
+            if(buttonElement.innerHTML === 'Subscribe'){//innerText
+            buttonElement.innerHTML = 'Subscribed';
+            }else {
+          buttonElement.innerHTML = 'Subscribe';
+           }
+           }
+        </script>
+    </body>
+  </head>
+</html>
