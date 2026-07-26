@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>function</title>
+        <body>
+            <buttton onclick=""class="js-button">Click
+
+            </buttton>
+            <script>
+                const buttonElement=document.querySelector('.js-button');
+                const eventListener=()=>{
+                    console.log('click');
+                };
+                buttonElement.addEventListener('click',eventListener);
+                    
+                
+                buttonElement.removeEventListener('click',eventListener);
+                buttonElement.addEventListener('click',()=>{
+                    console.log('click2');
+                });
+                    
+                /*setTimeout(function(){
+                    console.log('timeout');
+                
+                console.log('timeout2')},3000);//ms
+                console.log('next line');//asynchronous code-wont wait for one line to finish before going to the next line
+                //synchronous code-will wait for one line to finish 
+                setInterval(function(){
+                 console.log('interval');
+                },3000);
+                console.log('next line2');
+                
+               [
+                'make dinner','wash dishesh'
+               ].forEach(function(value,index){
+                console.log(index);
+                console.log(value);
+               })
+               const arrowFunction=(param)=>{
+ //brckarts are optional for ojne param  
+               console.log('helo');
+               };
+               arrowFunction();
+               const object2={
+                method:()=>{
+
+                },
+                method(){
+
+                }
+               };*/
+               
+            </script>
+        </body>
+    </head>
+</html>

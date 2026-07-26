@@ -25,8 +25,20 @@
           font-family:Arial;
 
          }
-         
-      
+         .cost-input{
+          font-size:15px;
+          padding:10px;
+          }
+
+        .calculate-button{
+          font-size:15px;
+          padding:12px 15px;
+          background-color:green;
+          color:white;
+          border:none;
+          cursor:pointer;
+        }
+        
     </style>
     <body>
         <p>Youtube Subscribe Button</p>
@@ -37,12 +49,12 @@
 
         <p>Amazon shipping calculator</p>
         <input placeholder="Cost of order"
-        class="js-cost-input" onkeydown="
+        class="js-cost-input cost-input" onkeydown="
         handleCostKeydown(event);
         ">
         <button onclick="
           calculateTotal();
-        ">calculator</button>
+        "class="calculate-button">calculator</button>
         <p class="js-total-cost"></p>
         
         <script>

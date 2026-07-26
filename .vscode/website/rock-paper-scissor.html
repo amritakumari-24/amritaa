@@ -2,16 +2,24 @@
 <html>
     <head>
         <title>Rock Paper Scissors</title>
+        <style>
+          body{
+            background-color:rgb(25,25,25);
+            color:white;
+            font-family:Arial;
+
+          }
+
+        </style>
     </head>
     <body>
-        <p>Rock Paper Scissors</p>
-        <button onclick="
-          playGame('rock');
-        ">Rock</button>
-        <button onclick="
-          
-          playGame('paper');
-        ">Paper</button>
+        <p class="title">Rock Paper Scissors</p>
+        <button class="js-rock-button">Rock</button>
+        <button class="js-paper-button">Paper</button>
+        <button class="js-scissors-button">Scissors</button>
+        <p class='js-result'></p>
+        <p class='js-moves'></p>
+        <p class='js-score'></p>
         <button onclick="
           
           
@@ -29,15 +37,57 @@
         localStorage.removeItem('score');
         updateScoreElement();
         ">Reset Score</button>
+        <button class="autoplay-button" onclick="autoPlay();">Auto play</button>
                               
 
         <script>
+
+          let isAutoPlaying=false;
+          let intervalId;
+          
+          function autoPlay(){
+            if(!isAutoPlaying){
+               intervalId=setInterval(()=>{
+              const playerMove=pickComputerMove();
+              playGame(playerMove);
+            },1000);
+            isAutoPlaying=true;
+            }
+            else{
+              clearInterval(intervalId);
+              isAutoPlaying=false;
+            }
+          }
+            document.querySelector('.js-rock-button').addEventListener('click',()=>{
+              playGame('rock');
+            })
+            document.querySelector('.js-paper-button').addEventListener('click',()=>{
+              playGame('paper');
+            })
+            document.querySelector('.js-scissors-button').addEventListener('click',()=>{
+              playGame('scissors');
+            })
+            document.body.addEventListener('keydown',(event)=>{
+              if(event.key==='r'){
+               playGame('rock');
+
+              }
+              else if(event.key==='p'){
+                playGame('paper');
+              }
+              else if(event.key==='s'){
+                playGame('scissors');
+              }
+              }
+              
+            );
             let score = JSON.parse(localStorage.getItem('score')) || {
               wins: 0,
               losses: 0,
               ties: 0,
             };
             updateScoreElement();
+            
           function playGame(playerMove) {
             const computerMove = pickComputerMove();
             let result='';
